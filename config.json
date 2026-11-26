@@ -1,0 +1,145 @@
+{
+  "custo_milheiro_padrao_brl": {
+    "AVIOS": 52.0,
+    "IBERIA": 52.0,
+    "QATAR": 52.0,
+    "BRITISH": 52.0,
+    "SMILES": 15.5,
+    "LATAM": 24.5,
+    "AZUL": 15.0,
+    "TAP": 42.0,
+    "FLYING_BLUE": 55.0,
+    "PADRAO": 22.0
+  },
+  "cias_exigem_visto_eua_bloquear": [
+    "AMERICAN AIRLINES",
+    "UNITED",
+    "DELTA",
+    "AA",
+    "UA",
+    "DL"
+  ],
+  "hubs_intermedio_asia_sem_visto": [
+    {
+      "hub_nome": "Madri",
+      "hub_iata": "MAD",
+      "iatas_match": ["MAD"],
+      "pais": "Espanha",
+      "trechos_asia_estimados_brl": {
+        "China (Pequim/Xangai)": { "preco_medio_iv": 2290, "cia": "Air China / China Eastern (Sem Visto)", "dest_iata": "PEK" },
+        "Tailândia (Bangkok)": { "preco_medio_iv": 2400, "cia": "Air China / Saudia / Etihad", "dest_iata": "BKK" },
+        "Japão (Tóquio)": { "preco_medio_iv": 2650, "cia": "Air China / China Southern", "dest_iata": "TYO" },
+        "Indonésia (Bali)": { "preco_medio_iv": 2850, "cia": "Saudia / Etihad / China Southern", "dest_iata": "DPS" }
+      }
+    },
+    {
+      "hub_nome": "Milão",
+      "hub_iata": "MIL",
+      "iatas_match": ["MIL", "MXP", "LIN"],
+      "pais": "Itália",
+      "trechos_asia_estimados_brl": {
+        "China (Xangai/Pequim)": { "preco_medio_iv": 2100, "cia": "Air China / China Eastern (Voo Direto)", "dest_iata": "PVG" },
+        "Tailândia (Bangkok)": { "preco_medio_iv": 2390, "cia": "Air China / Saudia", "dest_iata": "BKK" },
+        "Japão (Tóquio)": { "preco_medio_iv": 2690, "cia": "Air China / China Eastern", "dest_iata": "TYO" },
+        "Indonésia (Bali)": { "preco_medio_iv": 2890, "cia": "Saudia / China Southern", "dest_iata": "DPS" }
+      }
+    },
+    {
+      "hub_nome": "Paris",
+      "hub_iata": "PAR",
+      "iatas_match": ["PAR", "CDG", "ORY"],
+      "pais": "França",
+      "trechos_asia_estimados_brl": {
+        "China (Pequim/Xangai)": { "preco_medio_iv": 2250, "cia": "Air China / China Eastern", "dest_iata": "PVG" },
+        "Tailândia (Bangkok)": { "preco_medio_iv": 2490, "cia": "Air China / Gulf Air", "dest_iata": "BKK" },
+        "Japão (Tóquio)": { "preco_medio_iv": 2750, "cia": "Air China / China Eastern", "dest_iata": "TYO" }
+      }
+    },
+    {
+      "hub_nome": "Atenas",
+      "hub_iata": "ATH",
+      "iatas_match": ["ATH"],
+      "pais": "Grécia",
+      "trechos_asia_estimados_brl": {
+        "Tailândia (Bangkok via Scoot)": { "preco_medio_iv": 2190, "cia": "Scoot (Low-Cost Singapore Airlines)", "dest_iata": "BKK" },
+        "Indonésia (Bali via Scoot)": { "preco_medio_iv": 2390, "cia": "Scoot (via Singapura)", "dest_iata": "DPS" }
+      }
+    }
+  ],
+  "roteiros_eurotrip_15_dias": [
+    {
+      "id": "euro_festa_med",
+      "nome": "🇪🇸🇮🇹 Eurotrip 15 Dias: Espanha + Ibiza + Itália (Sol & Balada)",
+      "hubs_entrada": ["MAD", "BCN", "ROM", "MIL"],
+      "roteiro": "Madri (3d) ➔ Ibiza (4d) ➔ Barcelona (4d) ➔ Roma ou Milão (4d)",
+      "custo_interno_estimado_brl": 590,
+      "transporte_interno": "Voos Ryanair/Vueling (€25–€45) + Trem Rápido",
+      "teto_excelente_total_voos": 3950
+    },
+    {
+      "id": "euro_nightlife_central",
+      "nome": "🇳🇱🇩🇪🇭🇺 Eurotrip 15 Dias: Amsterdã + Berlim + Praga + Budapeste (Nightlife Lendária)",
+      "hubs_entrada": ["AMS", "BER", "MAD", "MIL", "LIS"],
+      "roteiro": "Amsterdã (4d) ➔ Berlim (4d) ➔ Praga (3d) ➔ Budapeste Ruin Bars (4d)",
+      "custo_interno_estimado_brl": 640,
+      "transporte_interno": "Trens Europeus / FlixBus / EasyJet",
+      "teto_excelente_total_voos": 4050
+    },
+    {
+      "id": "euro_iberia_italia",
+      "nome": "🇵🇹🇪🇸🇮🇹 Eurotrip 15 Dias: Lisboa + Madri/Barcelona + Roma",
+      "hubs_entrada": ["LIS", "OPO", "MAD", "BCN", "ROM"],
+      "roteiro": "Lisboa Bairro Alto (4d) ➔ Madri (3d) ➔ Barcelona (4d) ➔ Roma Trastevere (4d)",
+      "custo_interno_estimado_brl": 560,
+      "transporte_interno": "Ryanair / Tap / Vueling",
+      "teto_excelente_total_voos": 3900
+    },
+    {
+      "id": "euro_verao_ilhas",
+      "nome": "🇮🇹🇭🇷🇬🇷 Eurotrip 15 Dias: Itália + Croácia (Split/Hvar) + Grécia (Atenas/Mykonos)",
+      "hubs_entrada": ["MIL", "ROM", "ATH"],
+      "roteiro": "Milão/Veneza (3d) ➔ Split & Hvar (5d) ➔ Atenas & Mykonos/Ios (7d)",
+      "custo_interno_estimado_brl": 690,
+      "transporte_interno": "Ryanair / Volotea / Wizz Air",
+      "teto_excelente_total_voos": 4150
+    }
+  ],
+  "teto_combo_asia_excelente_brl": 5650,
+  "grupos": {
+    "LITORAL_RAO": {
+      "titulo": "🏖️ RP (RAO) ➔ Rio, Jeri & Litoral (APENAS OFERTAS EXCELENTES)",
+      "origens_permitidas": ["RAO"],
+      "destinos": [
+        { "id": "rio", "nome": "Rio de Janeiro", "bandeira": "🇧🇷", "iatas": ["RIO", "GIG", "SDU"], "keywords": ["rio de janeiro", "santos dumont", "galeao", "galeão"], "preco_normal": 1150, "teto_excelente": 520 },
+        { "id": "jeri", "nome": "Jericoacoara", "bandeira": "🇧🇷", "iatas": ["JJD"], "keywords": ["jericoacoara", "jeri"], "preco_normal": 2100, "teto_excelente": 1150 },
+        { "id": "floripa_bc", "nome": "Florianópolis / Baln. Camboriú", "bandeira": "🇧🇷", "iatas": ["FLN", "NVT"], "keywords": ["florianopolis", "florianópolis", "navegantes", "balneario camboriu", "balneário camboriú"], "preco_normal": 1150, "teto_excelente": 580 },
+        { "id": "vitoria_es", "nome": "Vitória / Guarapari", "bandeira": "🇧🇷", "iatas": ["VIX"], "keywords": ["vitoria", "vitória", "guarapari"], "preco_normal": 1100, "teto_excelente": 560 },
+        { "id": "bahia_litoral", "nome": "Salvador / Porto Seguro / Ilhéus", "bandeira": "🇧🇷", "iatas": ["SSA", "BPS", "IOS"], "keywords": ["salvador", "porto seguro", "ilheus", "ilhéus"], "preco_normal": 1350, "teto_excelente": 720 },
+        { "id": "nordeste_praias", "nome": "Maceió / Recife / Natal / Fortaleza / J. Pessoa / São Luís", "bandeira": "🇧🇷", "iatas": ["MCZ", "REC", "NAT", "FOR", "JPA", "AJU", "SLZ"], "keywords": ["maceio", "maceió", "recife", "natal", "fortaleza", "joao pessoa", "joão pessoa", "aracaju", "sao luis", "são luís"], "preco_normal": 1650, "teto_excelente": 899 }
+      ]
+    },
+    "EUROPA_JOVEM": {
+      "titulo": "🇪🇺 SP ➔ Itália, Espanha & Vida Noturna Jovem (APENAS EXCELENTES - SAIU PEGOU!)",
+      "origens_permitidas": ["SAO", "RAO", "VCP"],
+      "destinos": [
+        { "id": "espanha", "nome": "Espanha (Ibiza, Barcelona, Madri, Maiorca)", "bandeira": "🇪🇸", "iatas": ["IBZ", "BCN", "MAD", "PMI", "AGP", "VLC", "SVQ"], "keywords": ["ibiza", "barcelona", "madri", "madrid", "espanha", "maiorca", "mallorca", "malaga", "málaga", "valencia", "valência"], "preco_normal": 5400, "teto_excelente": 3290 },
+        { "id": "italia", "nome": "Itália (Roma, Milão, Nápoles/Amalfi, Bolonha)", "bandeira": "🇮🇹", "iatas": ["ROM", "FCO", "MIL", "MXP", "LIN", "NAP", "VCE", "FLR", "BLQ", "CTA", "PMO"], "keywords": ["italia", "itália", "roma", "milao", "milão", "napoles", "nápoles", "florenca", "florença", "veneza", "bolonha"], "preco_normal": 5500, "teto_excelente": 3450 },
+        { "id": "holanda_alemanha", "nome": "Amsterdã & Berlim (Festivais / Techno / Clubes)", "bandeira": "🇳🇱🇩🇪", "iatas": ["AMS", "BER"], "keywords": ["amsterda", "amsterdã", "amsterdam", "berlim", "berlin"], "preco_normal": 5600, "teto_excelente": 3450 },
+        { "id": "leste_jovem", "nome": "Budapeste & Praga (Ruin Bars & Noite Jovem)", "bandeira": "🇭🇺🇨🇿", "iatas": ["BUD", "PRG"], "keywords": ["budapeste", "budapest", "praga", "prague"], "preco_normal": 5800, "teto_excelente": 3550 },
+        { "id": "portugal_jovem", "nome": "Lisboa, Porto & Algarve (Bairro Alto / Verão)", "bandeira": "🇵🇹", "iatas": ["LIS", "OPO", "FAO"], "keywords": ["lisboa", "algarve", "faro", "portugal"], "preco_normal": 5100, "teto_excelente": 3250 },
+        { "id": "mediterraneo_festas", "nome": "Mykonos / Atenas, Croácia (Split/Hvar) & Malta", "bandeira": "🇬🇷🇭🇷🇲🇹", "iatas": ["ATH", "JMK", "JTR", "SPU", "DBV", "ZAG", "MLA"], "keywords": ["mykonos", "atenas", "grecia", "grécia", "split", "hvar", "dubrovnik", "croacia", "croácia", "malta"], "preco_normal": 6100, "teto_excelente": 3650 },
+        { "id": "dublin_londres", "nome": "Dublin & Londres (Pubs / Vida Jovem)", "bandeira": "🇮🇪🇬🇧", "iatas": ["DUB", "LON", "LHR", "LGW"], "keywords": ["dublin", "irlanda", "londres"], "preco_normal": 5600, "teto_excelente": 3450 }
+      ]
+    },
+    "ASIA_ALVO": {
+      "titulo": "🏯 Ásia Sem Visto EUA: Tailândia, Japão, Bali & China (APENAS EXCELENTES)",
+      "origens_permitidas": ["SAO", "RAO", "VCP"],
+      "destinos": [
+        { "id": "tailandia", "nome": "Tailândia (Bangkok, Phuket, Chiang Mai)", "bandeira": "🇹🇭", "iatas": ["BKK", "DMK", "HKT", "CNX", "KBV"], "keywords": ["tailandia", "tailândia", "bangkok", "bangcoc", "phuket", "krabi", "chiang mai"], "preco_normal": 7800, "teto_excelente": 4950 },
+        { "id": "japao", "nome": "Japão (Tóquio, Osaka, Kyoto)", "bandeira": "🇯🇵", "iatas": ["TYO", "NRT", "HND", "OSA", "KIX"], "keywords": ["japao", "japão", "toquio", "tóquio", "tokyo", "osaka", "kyoto", "narita", "haneda"], "preco_normal": 8500, "teto_excelente": 5250 },
+        { "id": "indonesia", "nome": "Indonésia (Bali / Jacarta)", "bandeira": "🇮🇩", "iatas": ["DPS", "CGK"], "keywords": ["indonesia", "indonésia", "bali", "denpasar", "jacarta"], "preco_normal": 8600, "teto_excelente": 5300 },
+        { "id": "china", "nome": "China (Pequim, Xangai, Guangzhou, Hong Kong)", "bandeira": "🇨🇳", "iatas": ["PEK", "PKX", "PVG", "SHA", "CAN", "HKG", "SZX"], "keywords": ["china", "pequim", "beijing", "xangai", "shanghai", "guangzhou", "hong kong"], "preco_normal": 7900, "teto_excelente": 4900 }
+      ]
+    }
+  }
+}

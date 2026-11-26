@@ -1,0 +1,39 @@
+name: JVS Alerta de Voos 24/7 (Madrugada, Noite e Fim de Semana)
+
+on:
+  schedule:
+    # Roda a cada 20 minutos, 24 horas por dia, 7 dias por semana (inclusive com seu PC desligado!)
+    - cron: "*/20 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  radar-voos:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependências leves
+        run: pip install requests openpyxl
+
+      - name: Executar Varredura 'Saiu, Pegou!' e Notificar iPhone (Telegram)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scanner.py --cloud
+
+      - name: Salvar histórico de ofertas já enviadas e Planilha Excel atualizada
+        run: |
+          git config user.name "JVS Radar Bot"
+          git config user.email "radar@jvs.local"
+          git add seen_deals.json ultimas_ofertas.json Relatorio_Viagens_JVS.xlsx painel_viagens.html
+          git diff --staged --quiet || git commit -m "chore: atualizacao automatica radar 24/7"
+          git push
