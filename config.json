@@ -25,86 +25,191 @@
       "hub_iata": "MAD",
       "iatas_match": ["MAD"],
       "pais": "Espanha",
-      "trechos_asia_estimados_brl": {
-        "China (Pequim/Xangai)": { "preco_medio_iv": 2290, "cia": "Air China / China Eastern (Sem Visto)", "dest_iata": "PEK" },
-        "Tailândia (Bangkok)": { "preco_medio_iv": 2400, "cia": "Air China / Saudia / Etihad", "dest_iata": "BKK" },
-        "Japão (Tóquio)": { "preco_medio_iv": 2650, "cia": "Air China / China Southern", "dest_iata": "TYO" },
-        "Indonésia (Bali)": { "preco_medio_iv": 2850, "cia": "Saudia / Etihad / China Southern", "dest_iata": "DPS" }
-      }
+      "destinos_asia": [
+        { "nome": "Tailândia (Bangkok)", "dest_iata": "BKK", "bandeira": "🇹🇭", "preco_normal_direto": 8200 },
+        { "nome": "China (Pequim)", "dest_iata": "PEK", "bandeira": "🇨🇳", "preco_normal_direto": 8100 },
+        { "nome": "China (Xangai)", "dest_iata": "PVG", "bandeira": "🇨🇳", "preco_normal_direto": 8100 },
+        { "nome": "Japão (Tóquio)", "dest_iata": "NRT", "bandeira": "🇯🇵", "preco_normal_direto": 8900 },
+        { "nome": "Indonésia (Bali)", "dest_iata": "DPS", "bandeira": "🇮🇩", "preco_normal_direto": 8900 }
+      ]
     },
     {
       "hub_nome": "Milão",
       "hub_iata": "MIL",
       "iatas_match": ["MIL", "MXP", "LIN"],
       "pais": "Itália",
-      "trechos_asia_estimados_brl": {
-        "China (Xangai/Pequim)": { "preco_medio_iv": 2100, "cia": "Air China / China Eastern (Voo Direto)", "dest_iata": "PVG" },
-        "Tailândia (Bangkok)": { "preco_medio_iv": 2390, "cia": "Air China / Saudia", "dest_iata": "BKK" },
-        "Japão (Tóquio)": { "preco_medio_iv": 2690, "cia": "Air China / China Eastern", "dest_iata": "TYO" },
-        "Indonésia (Bali)": { "preco_medio_iv": 2890, "cia": "Saudia / China Southern", "dest_iata": "DPS" }
-      }
+      "destinos_asia": [
+        { "nome": "China (Xangai)", "dest_iata": "PVG", "bandeira": "🇨🇳", "preco_normal_direto": 8100 },
+        { "nome": "Tailândia (Bangkok)", "dest_iata": "BKK", "bandeira": "🇹🇭", "preco_normal_direto": 8200 },
+        { "nome": "Japão (Tóquio)", "dest_iata": "NRT", "bandeira": "🇯🇵", "preco_normal_direto": 8900 },
+        { "nome": "Indonésia (Bali)", "dest_iata": "DPS", "bandeira": "🇮🇩", "preco_normal_direto": 8900 }
+      ]
+    },
+    {
+      "hub_nome": "Roma",
+      "hub_iata": "ROM",
+      "iatas_match": ["ROM", "FCO"],
+      "pais": "Itália",
+      "destinos_asia": [
+        { "nome": "Tailândia (Bangkok)", "dest_iata": "BKK", "bandeira": "🇹🇭", "preco_normal_direto": 8200 },
+        { "nome": "China (Pequim)", "dest_iata": "PEK", "bandeira": "🇨🇳", "preco_normal_direto": 8100 },
+        { "nome": "Japão (Tóquio)", "dest_iata": "NRT", "bandeira": "🇯🇵", "preco_normal_direto": 8900 }
+      ]
     },
     {
       "hub_nome": "Paris",
       "hub_iata": "PAR",
       "iatas_match": ["PAR", "CDG", "ORY"],
       "pais": "França",
-      "trechos_asia_estimados_brl": {
-        "China (Pequim/Xangai)": { "preco_medio_iv": 2250, "cia": "Air China / China Eastern", "dest_iata": "PVG" },
-        "Tailândia (Bangkok)": { "preco_medio_iv": 2490, "cia": "Air China / Gulf Air", "dest_iata": "BKK" },
-        "Japão (Tóquio)": { "preco_medio_iv": 2750, "cia": "Air China / China Eastern", "dest_iata": "TYO" }
-      }
+      "destinos_asia": [
+        { "nome": "Tailândia (Bangkok)", "dest_iata": "BKK", "bandeira": "🇹🇭", "preco_normal_direto": 8200 },
+        { "nome": "China (Xangai)", "dest_iata": "PVG", "bandeira": "🇨🇳", "preco_normal_direto": 8100 },
+        { "nome": "Japão (Tóquio)", "dest_iata": "NRT", "bandeira": "🇯🇵", "preco_normal_direto": 8900 }
+      ]
     },
     {
       "hub_nome": "Atenas",
       "hub_iata": "ATH",
       "iatas_match": ["ATH"],
       "pais": "Grécia",
-      "trechos_asia_estimados_brl": {
-        "Tailândia (Bangkok via Scoot)": { "preco_medio_iv": 2190, "cia": "Scoot (Low-Cost Singapore Airlines)", "dest_iata": "BKK" },
-        "Indonésia (Bali via Scoot)": { "preco_medio_iv": 2390, "cia": "Scoot (via Singapura)", "dest_iata": "DPS" }
-      }
+      "destinos_asia": [
+        { "nome": "Tailândia (Bangkok)", "dest_iata": "BKK", "bandeira": "🇹🇭", "preco_normal_direto": 8200 },
+        { "nome": "Indonésia (Bali)", "dest_iata": "DPS", "bandeira": "🇮🇩", "preco_normal_direto": 8900 }
+      ]
+    },
+    {
+      "hub_nome": "Lisboa",
+      "hub_iata": "LIS",
+      "iatas_match": ["LIS"],
+      "pais": "Portugal",
+      "destinos_asia": [
+        { "nome": "Tailândia (Bangkok)", "dest_iata": "BKK", "bandeira": "🇹🇭", "preco_normal_direto": 8200 },
+        { "nome": "China (Pequim)", "dest_iata": "PEK", "bandeira": "🇨🇳", "preco_normal_direto": 8100 }
+      ]
     }
   ],
   "roteiros_eurotrip_15_dias": [
     {
       "id": "euro_festa_med",
-      "nome": "🇪🇸🇮🇹 Eurotrip 15 Dias: Espanha + Ibiza + Itália (Sol & Balada)",
-      "hubs_entrada": ["MAD", "BCN", "ROM", "MIL"],
-      "roteiro": "Madri (3d) ➔ Ibiza (4d) ➔ Barcelona (4d) ➔ Roma ou Milão (4d)",
-      "custo_interno_estimado_brl": 590,
-      "transporte_interno": "Voos Ryanair/Vueling (€25–€45) + Trem Rápido",
-      "teto_excelente_total_voos": 3950
-    },
-    {
-      "id": "euro_nightlife_central",
-      "nome": "🇳🇱🇩🇪🇭🇺 Eurotrip 15 Dias: Amsterdã + Berlim + Praga + Budapeste (Nightlife Lendária)",
-      "hubs_entrada": ["AMS", "BER", "MAD", "MIL", "LIS"],
-      "roteiro": "Amsterdã (4d) ➔ Berlim (4d) ➔ Praga (3d) ➔ Budapeste Ruin Bars (4d)",
-      "custo_interno_estimado_brl": 640,
-      "transporte_interno": "Trens Europeus / FlixBus / EasyJet",
-      "teto_excelente_total_voos": 4050
+      "nome": "🇪🇸🏝️🇮🇹 Eurotrip Sol & Balada: Espanha + Ibiza + Itália",
+      "teto_excelente_total_voos": 4490,
+      "preco_normal_referencia": 6200,
+      "rotas_por_hub": {
+        "MAD": [
+          ["Madri", "MAD", 3],
+          ["Barcelona", "BCN", 4],
+          ["Ibiza", "IBZ", 4],
+          ["Roma", "FCO", 3]
+        ],
+        "BCN": [
+          ["Barcelona", "BCN", 4],
+          ["Ibiza", "IBZ", 4],
+          ["Roma", "FCO", 3],
+          ["Madri", "MAD", 3]
+        ],
+        "ROM": [
+          ["Roma", "FCO", 4],
+          ["Barcelona", "BCN", 4],
+          ["Ibiza", "IBZ", 3],
+          ["Madri", "MAD", 3]
+        ],
+        "MIL": [
+          ["Milão", "MXP", 3],
+          ["Roma", "FCO", 3],
+          ["Barcelona", "BCN", 4],
+          ["Ibiza", "IBZ", 4]
+        ]
+      }
     },
     {
       "id": "euro_iberia_italia",
-      "nome": "🇵🇹🇪🇸🇮🇹 Eurotrip 15 Dias: Lisboa + Madri/Barcelona + Roma",
-      "hubs_entrada": ["LIS", "OPO", "MAD", "BCN", "ROM"],
-      "roteiro": "Lisboa Bairro Alto (4d) ➔ Madri (3d) ➔ Barcelona (4d) ➔ Roma Trastevere (4d)",
-      "custo_interno_estimado_brl": 560,
-      "transporte_interno": "Ryanair / Tap / Vueling",
-      "teto_excelente_total_voos": 3900
+      "nome": "🇪🇸🇵🇹🇮🇹 Eurotrip Ibéria & Itália: Madri + Lisboa + Barcelona + Roma",
+      "teto_excelente_total_voos": 4390,
+      "preco_normal_referencia": 6100,
+      "rotas_por_hub": {
+        "MAD": [
+          ["Madri", "MAD", 3],
+          ["Lisboa (Bairro Alto)", "LIS", 4],
+          ["Barcelona", "BCN", 4],
+          ["Roma (Trastevere)", "FCO", 3]
+        ],
+        "LIS": [
+          ["Lisboa (Bairro Alto)", "LIS", 4],
+          ["Madri", "MAD", 3],
+          ["Barcelona", "BCN", 4],
+          ["Roma (Trastevere)", "FCO", 3]
+        ],
+        "BCN": [
+          ["Barcelona", "BCN", 4],
+          ["Roma (Trastevere)", "FCO", 4],
+          ["Lisboa (Bairro Alto)", "LIS", 3],
+          ["Madri", "MAD", 3]
+        ],
+        "ROM": [
+          ["Roma (Trastevere)", "FCO", 4],
+          ["Barcelona", "BCN", 4],
+          ["Madri", "MAD", 3],
+          ["Lisboa (Bairro Alto)", "LIS", 3]
+        ]
+      }
+    },
+    {
+      "id": "euro_nightlife_central",
+      "nome": "🇳🇱🇩🇪🇨🇿🇭🇺 Eurotrip Nightlife Lendária: Amsterdã + Berlim + Praga + Budapeste",
+      "teto_excelente_total_voos": 4490,
+      "preco_normal_referencia": 6300,
+      "rotas_por_hub": {
+        "AMS": [
+          ["Amsterdã", "AMS", 4],
+          ["Berlim", "BER", 4],
+          ["Praga", "PRG", 3],
+          ["Budapeste (Ruin Bars)", "BUD", 3]
+        ],
+        "BER": [
+          ["Berlim", "BER", 4],
+          ["Praga", "PRG", 3],
+          ["Budapeste (Ruin Bars)", "BUD", 4],
+          ["Amsterdã", "AMS", 3]
+        ],
+        "PRG": [
+          ["Praga", "PRG", 3],
+          ["Budapeste (Ruin Bars)", "BUD", 4],
+          ["Berlim", "BER", 4],
+          ["Amsterdã", "AMS", 3]
+        ],
+        "BUD": [
+          ["Budapeste (Ruin Bars)", "BUD", 4],
+          ["Praga", "PRG", 3],
+          ["Berlim", "BER", 4],
+          ["Amsterdã", "AMS", 3]
+        ]
+      }
     },
     {
       "id": "euro_verao_ilhas",
-      "nome": "🇮🇹🇭🇷🇬🇷 Eurotrip 15 Dias: Itália + Croácia (Split/Hvar) + Grécia (Atenas/Mykonos)",
-      "hubs_entrada": ["MIL", "ROM", "ATH"],
-      "roteiro": "Milão/Veneza (3d) ➔ Split & Hvar (5d) ➔ Atenas & Mykonos/Ios (7d)",
-      "custo_interno_estimado_brl": 690,
-      "transporte_interno": "Ryanair / Volotea / Wizz Air",
-      "teto_excelente_total_voos": 4150
+      "nome": "🇮🇹🇭🇷🇬🇷 Eurotrip Verão Mediterrâneo: Itália + Croácia (Split) + Grécia (Atenas/Mykonos)",
+      "teto_excelente_total_voos": 4550,
+      "preco_normal_referencia": 6500,
+      "rotas_por_hub": {
+        "ROM": [
+          ["Roma", "FCO", 4],
+          ["Split & Hvar", "SPU", 5],
+          ["Atenas & Mykonos", "ATH", 5]
+        ],
+        "MIL": [
+          ["Milão", "MXP", 3],
+          ["Split & Hvar", "SPU", 5],
+          ["Atenas & Mykonos", "ATH", 6]
+        ],
+        "ATH": [
+          ["Atenas & Mykonos", "ATH", 6],
+          ["Split & Hvar", "SPU", 5],
+          ["Roma", "FCO", 3]
+        ]
+      }
     }
   ],
-  "teto_combo_asia_excelente_brl": 5650,
+  "teto_combo_asia_excelente_brl": 6900,
   "grupos": {
     "LITORAL_RAO": {
       "titulo": "🏖️ RP (RAO) ➔ Rio, Jeri & Litoral (APENAS OFERTAS EXCELENTES)",
