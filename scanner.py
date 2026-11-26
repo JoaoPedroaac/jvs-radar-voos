@@ -1388,6 +1388,37 @@ def format_telegram_offer_msg(o: dict[str, Any]) -> str:
     )
 
 
+def format_telegram_eurotrip_msg(et: dict[str, Any]) -> str:
+    return (
+        f"🎒 <b>EUROTRIP 15 DIAS · TARIFA 'SAIU, PEGOU!'</b>\n\n"
+        f"🌍 <b>{html.escape(et['nome'])}</b>\n\n"
+        f"📍 <b>Porta de Entrada:</b> {html.escape(et['porta_entrada'])}\n"
+        f"🗺️ <b>Roteiro de 15 Dias:</b>\n"
+        f"   └ {html.escape(et['roteiro_15d'])}\n\n"
+        f"⭐ <b>CUSTOS DOS VOOS:</b>\n"
+        f"🛫 <b>Voo Principal (Brasil ⇄ Europa):</b> {format_brl(et['voo_principal_brl'], True)}\n"
+        f"🚆 <b>Voos Internos / Trens:</b> ~{format_brl(et['trechos_internos_brl'], True)} ({html.escape(et.get('transporte_interno', 'Low-cost/Trem'))})\n"
+        f"💰 <b>TOTAL DE TODAS AS PASSAGENS:</b> <b>{format_brl(et['total_passagens_eurotrip_brl'], True)}</b>\n"
+        f"💥 <b>Economia Real:</b> {format_brl(et['economia_brl'])} abaixo do normal\n\n"
+        f"💡 <i>Como emitir: Garanta primeiro o voo principal no link abaixo pelo menor valor; os trechos internos na Europa você emite na Ryanair/EasyJet ou trem sem complicação!</i>"
+    )
+
+
+def format_telegram_asia_msg(cb: dict[str, Any]) -> str:
+    return (
+        f"🏯 <b>ÁSIA VIA EUROPA · 100% SEM VISTO EUA</b>\n\n"
+        f"🌏 <b>{html.escape(cb['destino_asia'])}</b>\n\n"
+        f"🗺️ <b>Estratégia 2 Bilhetes:</b>\n"
+        f"   └ {html.escape(cb['rota_completa'])}\n\n"
+        f"⭐ <b>PREÇO DOS 2 BILHETES:</b>\n"
+        f"🎫 <b>Bilhete 1 (Brasil ⇄ Europa):</b> {format_brl(cb['leg1_preco'], True)}\n"
+        f"🎫 <b>Bilhete 2 (Europa ⇄ Ásia):</b> ~{format_brl(cb['leg2_preco'], True)} ({html.escape(cb['leg2_cia'])})\n"
+        f"💰 <b>TOTAL DOS 2 BILHETES:</b> <b>{format_brl(cb['total_combo_brl'], True)}</b>\n"
+        f"💥 <b>Economia vs Voo Direto:</b> {format_brl(cb['economia_vs_direto'])} economizados!\n\n"
+        f"💡 <i>Como emitir: Clique nos 2 botões abaixo para emitir os bilhetes separados. Conexão livre na Europa sem precisar de visto americano!</i>"
+    )
+
+
 def send_telegram_alerts(
     session: requests.Session,
     offers: list[dict[str, Any]],
@@ -1402,6 +1433,7 @@ def send_telegram_alerts(
     sent = 0
     api_url = f"https://api.telegram.org/bot{token}/sendMessage"
 
+    # 1. Enviar voos avulsos 'Saiu, Pegou!'
     for o in offers[:8]:
         msg = format_telegram_offer_msg(o)
         reply_markup = {
@@ -1429,32 +1461,60 @@ def send_telegram_alerts(
         except Exception:
             pass
 
-    # Send consolidated summary of unlocked 15-day Eurotrips & Asia Combos if new flights triggered them
-    if offers and (eurotrips or combos_asia):
-        lines = ["🌍 <b>COMBOS DESTRAVADOS POR ESSA TARIFA:</b>\n"]
-        for et in eurotrips[:2]:
-            lines.append(
-                f"🎒 <b>{html.escape(et['nome'])}</b>\n"
-                f"   └ Roteiro: {html.escape(et['roteiro_15d'])}\n"
-                f"   └ Total Voos + Internos: <b>{format_brl(et['total_passagens_eurotrip_brl'])}</b>\n"
-            )
-        for cb in combos_asia[:2]:
-            lines.append(
-                f"🏯 <b>{html.escape(cb['destino_asia'])} (Sem Visto EUA)</b>\n"
-                f"   └ {html.escape(cb['rota_completa'])}\n"
-                f"   └ Total 2 Bilhetes: <b>{format_brl(cb['total_combo_brl'])}</b>\n"
-            )
+    # 2. Enviar Eurotrips de 15 Dias com botão direto de emissão
+    for et in eurotrips[:3]:
+        msg = format_telegram_eurotrip_msg(et)
+        reply_markup = {
+            "inline_keyboard": [
+                [
+                    {"text": "✈️ Emitir Voo Entrada (Brasil ⇄ Europa) ↗", "url": et["url_voo_principal"]},
+                ]
+            ]
+        }
         try:
-            session.post(
+            r = session.post(
                 api_url,
                 json={
                     "chat_id": chat_id,
-                    "text": "\n".join(lines),
+                    "text": msg,
                     "parse_mode": "HTML",
                     "disable_web_page_preview": True,
+                    "reply_markup": reply_markup,
                 },
                 timeout=10,
             )
+            if r.status_code == 200:
+                sent += 1
+        except Exception:
+            pass
+
+    # 3. Enviar Combos Ásia via Europa (Sem Visto EUA) com botões para os 2 bilhetes
+    for cb in combos_asia[:3]:
+        msg = format_telegram_asia_msg(cb)
+        reply_markup = {
+            "inline_keyboard": [
+                [
+                    {"text": "✈️ 1. Emitir Brasil ⇄ Europa ↗", "url": cb["leg1_url"]},
+                ],
+                [
+                    {"text": "✈️ 2. Emitir Europa ⇄ Ásia ↗", "url": cb["leg2_url"]},
+                ],
+            ]
+        }
+        try:
+            r = session.post(
+                api_url,
+                json={
+                    "chat_id": chat_id,
+                    "text": msg,
+                    "parse_mode": "HTML",
+                    "disable_web_page_preview": True,
+                    "reply_markup": reply_markup,
+                },
+                timeout=10,
+            )
+            if r.status_code == 200:
+                sent += 1
         except Exception:
             pass
 
@@ -1485,6 +1545,20 @@ def run_scan(background: bool = False, cloud: bool = False, force_telegram: bool
     new_offers = [o for o in excellent_offers if o["id"] not in seen_keys]
     new_ids = {o["id"] for o in new_offers}
 
+    new_eurotrips = []
+    for et in eurotrips_15d:
+        et_key = f"et|{et['nome']}|{int(et['total_passagens_eurotrip_brl'])}"
+        if et_key not in seen_keys:
+            new_eurotrips.append(et)
+            seen_keys[et_key] = datetime.now().isoformat(timespec="seconds")
+
+    new_combos_asia = []
+    for cb in combos_asia:
+        cb_key = f"asia|{cb['destino_asia']}|{int(cb['total_combo_brl'])}"
+        if cb_key not in seen_keys:
+            new_combos_asia.append(cb)
+            seen_keys[cb_key] = datetime.now().isoformat(timespec="seconds")
+
     now_iso = datetime.now().isoformat(timespec="seconds")
     for o in excellent_offers:
         seen_keys[o["id"]] = now_iso
@@ -1505,10 +1579,13 @@ def run_scan(background: bool = False, cloud: bool = False, force_telegram: bool
     )
     render_html_dashboard(excellent_offers, eurotrips_15d, combos_asia, mileage_alerts, new_ids, excel_path)
 
-    # Dispatch Telegram mobile notifications (always on new deals, or all current deals if --test-telegram)
+    # Dispatch Telegram mobile notifications (always with direct emission links and buttons)
     tg_targets = excellent_offers if force_telegram else new_offers
-    if tg_targets:
-        send_telegram_alerts(session, tg_targets, eurotrips_15d, combos_asia, quiet=quiet)
+    tg_eurotrips = eurotrips_15d if force_telegram else new_eurotrips
+    tg_asia = combos_asia if force_telegram else new_combos_asia
+
+    if tg_targets or tg_eurotrips or tg_asia:
+        send_telegram_alerts(session, tg_targets, tg_eurotrips, tg_asia, quiet=quiet)
 
     if cloud:
         print(f"[CLOUD 24/7] Concluído: {len(excellent_offers)} excelentes ({len(new_offers)} novas notificadas no Telegram).")
