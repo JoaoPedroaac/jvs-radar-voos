@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-02T00:16:05",
+  "updated_at": "2026-12-02T21:39:59",
   "excellent_offers": [],
   "eurotrips_15d": [],
   "combos_asia_via_europa": [],
-  "mileage_alerts": []
+  "mileage_alerts": [
+    {
+      "fonte": "Passageiro de Primeira",
+      "data_pub": "2026-12-02",
+      "destino": "🇮🇪🇬🇧 Dublin & Londres (Pubs / Vida Jovem)",
+      "programa": "FLYING BLUE",
+      "companhia": "AIR FRANCE",
+      "milhas_ida_volta": 63000,
+      "custo_estimado_brl": 2006.0,
+      "titulo": "Classe Executiva da Air France para Londres por R$ 5.529 ou 63 mil milhas Flying Blue",
+      "link": "https://passageirodeprimeira.com/classe-executiva-da-air-france-para-londres-por-r-5-529-ou-63-mil-milhas-flying-blue/"
+    }
+  ]
 }
