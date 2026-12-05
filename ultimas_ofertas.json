@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-05T02:03:00",
+  "updated_at": "2026-12-05T10:46:40",
   "excellent_offers": [
     {
-      "id": "md|RAO|RIO|2027-03-09|391",
+      "id": "md|RAO|RIO|2027-03-06|391",
       "grupo": "LITORAL_RAO",
       "bandeira": "🇧🇷",
       "destino_grupo": "Rio de Janeiro",
@@ -22,17 +22,17 @@
       "preco_normal": 1150,
       "economia_brl": 759.0,
       "teto_excelente": 520,
-      "data_ida": "09/03/2027",
-      "data_volta": "16/03/2027",
-      "iso_ida": "2027-03-09",
-      "iso_volta": "2027-03-16",
+      "data_ida": "06/03/2027",
+      "data_volta": "13/03/2027",
+      "iso_ida": "2027-03-06",
+      "iso_volta": "2027-03-13",
       "stay_int": 7,
       "dias_estadia": "7 dias",
       "fonte": "Melhores Destinos",
       "titulo": "Só hoje! Cyber Monday tem passagens aéreas nacionais a partir de R$ 245 ida e volta!",
-      "url_calendario": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTA5agcIARIDUkFPcgcIARIDR0lHGh4SCjIwMjctMDMtMTZqBwgBEgNHSUdyBwgBEgNSQU9AAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL",
-      "url_emissao_direta": "https://cvc.com.br/passagens/v3/busca/RAO/RIO?dates=2027-03-09&dates=2027-03-16&utm_source=melhores_destinos&utm_medium=afiliado_direto&pmkt=6",
-      "url_google_flights": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTA5agcIARIDUkFPcgcIARIDR0lHGh4SCjIwMjctMDMtMTZqBwgBEgNHSUdyBwgBEgNSQU9AAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL"
+      "url_calendario": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTA2agcIARIDUkFPcgcIARIDR0lHGh4SCjIwMjctMDMtMTNqBwgBEgNHSUdyBwgBEgNSQU9AAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL",
+      "url_emissao_direta": "https://cvc.com.br/passagens/v3/busca/RAO/RIO?dates=2027-03-06&dates=2027-03-13&utm_source=melhores_destinos&utm_medium=afiliado_direto&pmkt=6",
+      "url_google_flights": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTA2agcIARIDUkFPcgcIARIDR0lHGh4SCjIwMjctMDMtMTNqBwgBEgNHSUdyBwgBEgNSQU9AAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL"
     },
     {
       "id": "md|RAO|VIX|2027-06-19|432",
