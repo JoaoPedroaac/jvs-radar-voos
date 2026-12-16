@@ -1,7 +1,101 @@
 {
-  "updated_at": "2026-12-15T08:20:15",
-  "excellent_offers": [],
-  "eurotrips_15d": [],
+  "updated_at": "2026-12-16T03:48:50",
+  "excellent_offers": [
+    {
+      "id": "md|SAO|MAD|2027-02-16|3166",
+      "grupo": "EUROPA_JOVEM",
+      "bandeira": "🇪🇸",
+      "destino_grupo": "Espanha (Ibiza, Barcelona, Madri, Maiorca)",
+      "destino_id": "espanha",
+      "cidade_destino": "Madri",
+      "iata_destino": "MAD",
+      "origem": "São Paulo (GRU/SAO)",
+      "origem_codigo": "SAO",
+      "origem_iata_real": "GRU",
+      "companhia": "AIR CHINA",
+      "modalidade": "PAGANTE",
+      "programa": "PAGANTE (R$)",
+      "milhas_total": 0,
+      "milhas_trecho": 0,
+      "preco_brl": 3166.0,
+      "preco_trecho_brl": 1583.0,
+      "preco_normal": 5400,
+      "economia_brl": 2234.0,
+      "teto_excelente": 3290,
+      "data_ida": "16/02/2027",
+      "data_volta": "08/03/2027",
+      "iso_ida": "2027-02-16",
+      "iso_volta": "2027-03-08",
+      "stay_int": 20,
+      "dias_estadia": "20 dias",
+      "fonte": "Melhores Destinos",
+      "titulo": "Bom preço! Voos de São Paulo para a Europa com bagagem despachada a partir de R$ 3.166 ida e volta",
+      "url_calendario": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTE2agcIARIDR1JVcgcIARIDTUFEGh4SCjIwMjctMDMtMDhqBwgBEgNNQURyBwgBEgNHUlVAAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL",
+      "url_emissao_direta": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=653569&ued=https%3A%2F%2Fbr.trip.com%2Fflights%2Fshowfarefirst%3Fdcity%3Dsao%26acity%3Dmad%26ddate%3D2027-02-16%26rdate%3D2027-03-08%26dairport%3DGRU%26aairport%3DMAD%26triptype%3Drt%26class%3Dy%26lowpricesource%3Dsearchform%26quantity%3D1%26searchboxarg%3Dt%26nonstoponly%3Doff%26locale%3Dpt-BR%26curr%3DBRL",
+      "url_google_flights": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTE2agcIARIDR1JVcgcIARIDTUFEGh4SCjIwMjctMDMtMDhqBwgBEgNNQURyBwgBEgNHUlVAAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL"
+    }
+  ],
+  "eurotrips_15d": [
+    {
+      "id": "et|euro_iberia_italia|GRU|MAD|2027-02-16|3815",
+      "nome": "🇪🇸🇵🇹🇮🇹 Eurotrip Ibéria & Itália: Madri + Lisboa + Barcelona + Roma",
+      "porta_entrada": "São Paulo (GRU/SAO) ✈️ Madri (MAD)",
+      "companhia_principal": "AIR CHINA",
+      "data_ida": "16/02/2027",
+      "data_volta": "08/03/2027",
+      "dias_estadia": "20 dias",
+      "roteiro_15d": "Madri (16/02 a 21/02) ➔ Lisboa (Bairro Alto) (21/02 a 26/02) ➔ Barcelona (26/02 a 03/03) ➔ Roma (Trastevere) (03/03 a 07/03) ➔ Retorno a Madri (07/03 ➔ embarque Brasil 08/03)",
+      "voo_principal_brl": 3166.0,
+      "trechos_internos_brl": 649.0,
+      "transporte_interno": "easyJet / Vueling / Wizz Air",
+      "trechos_internos_detalhe": [
+        {
+          "failed": false,
+          "data_curta": "21/02",
+          "iso_data": "2027-02-21",
+          "rota_curta": "MAD ➔ LIS",
+          "descricao": "21/02: Madri (MAD) ➔ Lisboa (Bairro Alto) (LIS)",
+          "preco_brl": 165.0,
+          "cia": "easyJet",
+          "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTIxagcIARIDTUFEcgcIARIDTElTQAFIAXABggELCP___________wGYAQI&hl=pt-BR&gl=BR&curr=BRL"
+        },
+        {
+          "failed": false,
+          "data_curta": "26/02",
+          "iso_data": "2027-02-26",
+          "rota_curta": "LIS ➔ BCN",
+          "descricao": "26/02: Lisboa (Bairro Alto) (LIS) ➔ Barcelona (BCN)",
+          "preco_brl": 182.0,
+          "cia": "Vueling",
+          "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTI2agcIARIDTElTcgcIARIDQkNOQAFIAXABggELCP___________wGYAQI&hl=pt-BR&gl=BR&curr=BRL"
+        },
+        {
+          "failed": false,
+          "data_curta": "03/03",
+          "iso_data": "2027-03-03",
+          "rota_curta": "BCN ➔ FCO",
+          "descricao": "03/03: Barcelona (BCN) ➔ Roma (Trastevere) (FCO)",
+          "preco_brl": 111.0,
+          "cia": "Wizz Air",
+          "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTAzagcIARIDQkNOcgcIARIDRkNPQAFIAXABggELCP___________wGYAQI&hl=pt-BR&gl=BR&curr=BRL"
+        },
+        {
+          "failed": false,
+          "data_curta": "07/03",
+          "iso_data": "2027-03-07",
+          "rota_curta": "FCO ➔ MAD",
+          "descricao": "07/03: Roma (Trastevere) (FCO) ➔ Madri (MAD)",
+          "preco_brl": 191.0,
+          "cia": "Wizz Air",
+          "url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTA3agcIARIDRkNPcgcIARIDTUFEQAFIAXABggELCP___________wGYAQI&hl=pt-BR&gl=BR&curr=BRL"
+        }
+      ],
+      "total_passagens_eurotrip_brl": 3815.0,
+      "economia_brl": 2285.0,
+      "url_voo_principal": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=653569&ued=https%3A%2F%2Fbr.trip.com%2Fflights%2Fshowfarefirst%3Fdcity%3Dsao%26acity%3Dmad%26ddate%3D2027-02-16%26rdate%3D2027-03-08%26dairport%3DGRU%26aairport%3DMAD%26triptype%3Drt%26class%3Dy%26lowpricesource%3Dsearchform%26quantity%3D1%26searchboxarg%3Dt%26nonstoponly%3Doff%26locale%3Dpt-BR%26curr%3DBRL",
+      "url_voo_principal_gf": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTE2agcIARIDR1JVcgcIARIDTUFEGh4SCjIwMjctMDMtMDhqBwgBEgNNQURyBwgBEgNHUlVAAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL"
+    }
+  ],
   "combos_asia_via_europa": [],
   "mileage_alerts": []
 }
