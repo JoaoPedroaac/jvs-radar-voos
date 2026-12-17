@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T22:31:44",
+  "updated_at": "2026-12-17T02:45:31",
   "excellent_offers": [
     {
       "id": "md|SAO|MAD|2027-02-16|3166",
@@ -38,9 +38,9 @@
   "eurotrips_15d": [],
   "combos_asia_via_europa": [
     {
-      "id": "asia|GRU|MAD|NRT|2027-02-16|3546",
-      "destino_asia": "🇯🇵 Japão (Tóquio)",
-      "rota_completa": "São Paulo (GRU/SAO) ✈️ Madri (MAD) ✈️ Japão (Tóquio)",
+      "id": "asia|GRU|MAD|PEK|2027-02-16|3546",
+      "destino_asia": "🇨🇳 China (Pequim)",
+      "rota_completa": "São Paulo (GRU/SAO) ✈️ Madri (MAD) ✈️ China (Pequim)",
       "hub_nome": "Madri (Espanha)",
       "leg1_origem_dest": "GRU ⇄ MAD",
       "leg1_cia": "AIR CHINA",
@@ -48,14 +48,14 @@
       "leg1_preco": 3166.0,
       "leg1_url": "https://www.awin1.com/cread.php?awinmid=119147&awinaffid=653569&ued=https%3A%2F%2Fbr.trip.com%2Fflights%2Fshowfarefirst%3Fdcity%3Dsao%26acity%3Dmad%26ddate%3D2027-02-16%26rdate%3D2027-03-08%26dairport%3DGRU%26aairport%3DMAD%26triptype%3Drt%26class%3Dy%26lowpricesource%3Dsearchform%26quantity%3D1%26searchboxarg%3Dt%26nonstoponly%3Doff%26locale%3Dpt-BR%26curr%3DBRL",
       "leg1_gf_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTE2agcIARIDR1JVcgcIARIDTUFEGh4SCjIwMjctMDMtMDhqBwgBEgNNQURyBwgBEgNHUlVAAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL",
-      "leg2_origem_dest": "MAD ⇄ NRT",
+      "leg2_origem_dest": "MAD ⇄ PEK",
       "leg2_datas": "18/02/2027 a 06/03/2027 (16 dias na Ásia + parada em Madri)",
       "leg2_preco": 380.0,
       "leg2_cia": "Cia Verificada Google Voos",
-      "leg2_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTE4agcIARIDTUFEcgcIARIDTlJUGh4SCjIwMjctMDMtMDZqBwgBEgNOUlRyBwgBEgNNQURAAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL",
-      "leg2_checkout_url": "https://br.mytrip.com/air?bounds=MADNRT2027-02-18,NRTMAD2027-03-06",
+      "leg2_url": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTE4agcIARIDTUFEcgcIARIDUEVLGh4SCjIwMjctMDMtMDZqBwgBEgNQRUtyBwgBEgNNQURAAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL",
+      "leg2_checkout_url": "https://br.mytrip.com/air?bounds=MADPEK2027-02-18,PEKMAD2027-03-06",
       "total_combo_brl": 3546.0,
-      "economia_vs_direto": 5354.0
+      "economia_vs_direto": 4554.0
     }
   ],
   "mileage_alerts": []
