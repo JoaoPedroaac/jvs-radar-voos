@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T15:47:44",
+  "updated_at": "2026-12-18T20:14:53",
   "excellent_offers": [
     {
       "id": "md|RAO|FLN|2027-02-17|471",
@@ -35,7 +35,7 @@
       "url_google_flights": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTE3agcIARIDUkFPcgcIARIDRkxOGh4SCjIwMjctMDItMjRqBwgBEgNGTE5yBwgBEgNSQU9AAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL"
     },
     {
-      "id": "md|RAO|JJD|2027-05-04|1107",
+      "id": "md|RAO|JJD|2027-05-04|937",
       "grupo": "LITORAL_RAO",
       "bandeira": "🇧🇷",
       "destino_grupo": "Jericoacoara",
@@ -50,10 +50,10 @@
       "programa": "PAGANTE (R$)",
       "milhas_total": 0,
       "milhas_trecho": 0,
-      "preco_brl": 1107.0,
-      "preco_trecho_brl": 553.5,
+      "preco_brl": 937.0,
+      "preco_trecho_brl": 468.5,
       "preco_normal": 2100,
-      "economia_brl": 993.0,
+      "economia_brl": 1163.0,
       "teto_excelente": 1150,
       "data_ida": "04/05/2027",
       "data_volta": "02/06/2027",
