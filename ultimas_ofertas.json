@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:08:24",
+  "updated_at": "2026-12-19T22:13:23",
   "excellent_offers": [
     {
       "id": "md|RAO|RIO|2027-03-23|418",
@@ -130,7 +130,7 @@
       "fonte": "Melhores Destinos",
       "titulo": "Somente neste fim de semana! Passagens aéreas nacionais a partir de R$ 315 ida e volta",
       "url_calendario": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTAyagcIARIDUkFPcgcIARIDSlBBGh4SCjIwMjctMDMtMDlqBwgBEgNKUEFyBwgBEgNSQU9AAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL",
-      "url_emissao_direta": "https://www.decolar.com/shop/flights/results/roundtrip/RAO/JPA/2027-03-02/2027-03-09/1/0/0?di=1-0&cabinType=&utm_source=melhoresdestinos&utm_medium=post_oferta",
+      "url_emissao_direta": "https://www.viajanet.com.br/shop/flights/results/roundtrip/RAO/JPA/2027-03-02/2027-03-09/1/0/0?di=1-0&cabinType=&utm_source=melhoresdestinos&utm_medium=post_oferta",
       "url_google_flights": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTAyagcIARIDUkFPcgcIARIDSlBBGh4SCjIwMjctMDMtMDlqBwgBEgNKUEFyBwgBEgNSQU9AAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL"
     },
     {
@@ -165,6 +165,39 @@
       "url_calendario": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA2LTAxagcIARIDUkFPcgcIARIDUkVDGh4SCjIwMjctMDYtMTNqBwgBEgNSRUNyBwgBEgNSQU9AAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL",
       "url_emissao_direta": "https://www.viajanet.com.br/shop/flights/results/roundtrip/RAO/REC/2027-06-01/2027-06-13/1/0/0?di=1-0&cabinType=&utm_source=melhoresdestinos&utm_medium=post_oferta",
       "url_google_flights": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA2LTAxagcIARIDUkFPcgcIARIDUkVDGh4SCjIwMjctMDYtMTNqBwgBEgNSRUNyBwgBEgNSQU9AAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL"
+    },
+    {
+      "id": "md|RAO|NAT|2027-06-17|871",
+      "grupo": "LITORAL_RAO",
+      "bandeira": "🇧🇷",
+      "destino_grupo": "Maceió / Recife / Natal / Fortaleza / J. Pessoa / São Luís",
+      "destino_id": "nordeste_praias",
+      "cidade_destino": "Natal",
+      "iata_destino": "NAT",
+      "origem": "Ribeirão Preto (RAO)",
+      "origem_codigo": "RAO",
+      "origem_iata_real": "RAO",
+      "companhia": "LATAM",
+      "modalidade": "PAGANTE",
+      "programa": "PAGANTE (R$)",
+      "milhas_total": 0,
+      "milhas_trecho": 0,
+      "preco_brl": 871.0,
+      "preco_trecho_brl": 435.5,
+      "preco_normal": 1650,
+      "economia_brl": 779.0,
+      "teto_excelente": 899,
+      "data_ida": "17/06/2027",
+      "data_volta": "24/06/2027",
+      "iso_ida": "2027-06-17",
+      "iso_volta": "2027-06-24",
+      "stay_int": 7,
+      "dias_estadia": "7 dias",
+      "fonte": "Melhores Destinos",
+      "titulo": "Somente neste fim de semana! Passagens aéreas nacionais a partir de R$ 315 ida e volta",
+      "url_calendario": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA2LTE3agcIARIDUkFPcgcIARIDTkFUGh4SCjIwMjctMDYtMjRqBwgBEgNOQVRyBwgBEgNSQU9AAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL",
+      "url_emissao_direta": "https://www.viajanet.com.br/shop/flights/results/roundtrip/RAO/NAT/2027-06-17/2027-06-24/1/0/0?di=1-0&cabinType=&utm_source=melhoresdestinos&utm_medium=post_oferta",
+      "url_google_flights": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA2LTE3agcIARIDUkFPcgcIARIDTkFUGh4SCjIwMjctMDYtMjRqBwgBEgNOQVRyBwgBEgNSQU9AAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL"
     },
     {
       "id": "md|RAO|JJD|2027-04-07|1119",
