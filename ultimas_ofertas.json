@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:34:39",
+  "updated_at": "2026-12-26T22:22:22",
   "excellent_offers": [
     {
       "id": "md|RAO|FLN|2027-03-26|433",
@@ -233,7 +233,7 @@
       "url_google_flights": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAzLTI3agcIARIDUkFPcgcIARIDUkVDGh4SCjIwMjctMDQtMDNqBwgBEgNSRUNyBwgBEgNSQU9AAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL"
     },
     {
-      "id": "md|RAO|NAT|2027-02-27|817",
+      "id": "md|RAO|NAT|2027-06-09|817",
       "grupo": "LITORAL_RAO",
       "bandeira": "🇧🇷",
       "destino_grupo": "Maceió / Recife / Natal / Fortaleza / J. Pessoa / São Luís",
@@ -253,20 +253,32 @@
       "preco_normal": 1650,
       "economia_brl": 833.0,
       "teto_excelente": 899,
-      "data_ida": "27/02/2027",
-      "data_volta": "06/03/2027",
-      "iso_ida": "2027-02-27",
-      "iso_volta": "2027-03-06",
-      "stay_int": 7,
-      "dias_estadia": "7 dias",
+      "data_ida": "09/06/2027",
+      "data_volta": "17/06/2027",
+      "iso_ida": "2027-06-09",
+      "iso_volta": "2027-06-17",
+      "stay_int": 8,
+      "dias_estadia": "8 dias",
       "fonte": "Melhores Destinos",
       "titulo": "Última chamada! Mais de 450 mil voos nacionais da Azul, Gol e Latam a partir de R$ 278 ida e volta!",
-      "url_calendario": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTI3agcIARIDUkFPcgcIARIDTkFUGh4SCjIwMjctMDMtMDZqBwgBEgNOQVRyBwgBEgNSQU9AAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL",
-      "url_emissao_direta": "https://www.viajanet.com.br/shop/flights/results/roundtrip/RAO/NAT/2027-02-27/2027-03-06/1/0/0?di=1-0&cabinType=&utm_source=melhoresdestinos&utm_medium=post_oferta",
-      "url_google_flights": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAyLTI3agcIARIDUkFPcgcIARIDTkFUGh4SCjIwMjctMDMtMDZqBwgBEgNOQVRyBwgBEgNSQU9AAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL"
+      "url_calendario": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA2LTA5agcIARIDUkFPcgcIARIDTkFUGh4SCjIwMjctMDYtMTdqBwgBEgNOQVRyBwgBEgNSQU9AAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL",
+      "url_emissao_direta": "https://www.viajanet.com.br/shop/flights/results/roundtrip/RAO/NAT/2027-06-09/2027-06-17/1/0/0?di=1-0&cabinType=&utm_source=melhoresdestinos&utm_medium=post_oferta",
+      "url_google_flights": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA2LTA5agcIARIDUkFPcgcIARIDTkFUGh4SCjIwMjctMDYtMTdqBwgBEgNOQVRyBwgBEgNSQU9AAUgBcAGCAQsI____________AZgBAQ&hl=pt-BR&gl=BR&curr=BRL"
     }
   ],
   "eurotrips_15d": [],
   "combos_asia_via_europa": [],
-  "mileage_alerts": []
+  "mileage_alerts": [
+    {
+      "fonte": "Pontos pra Voar",
+      "data_pub": "2026-12-24",
+      "destino": "🇧🇷 Maceió / Recife / Natal / Fortaleza / J. Pessoa / São Luís",
+      "programa": "LATAM PASS",
+      "companhia": "LATAM",
+      "milhas_ida_volta": 3472,
+      "custo_estimado_brl": 180.06,
+      "titulo": "Véspera de Natal: encontre passagens nacionais a partir de 3.472 milhas LATAM Pass",
+      "link": "https://pontospravoar.com/vespera-natal-encontre-passagens-nacionais-3472-milhas-latam-pass/"
+    }
+  ]
 }
