@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T00:46:21",
+  "updated_at": "2026-12-26T06:53:50",
   "excellent_offers": [
     {
       "id": "md|RAO|FLN|2027-03-27|392",
@@ -235,17 +235,5 @@
   ],
   "eurotrips_15d": [],
   "combos_asia_via_europa": [],
-  "mileage_alerts": [
-    {
-      "fonte": "Pontos pra Voar",
-      "data_pub": "2026-12-24",
-      "destino": "🇧🇷 Maceió / Recife / Natal / Fortaleza / J. Pessoa / São Luís",
-      "programa": "LATAM PASS",
-      "companhia": "LATAM",
-      "milhas_ida_volta": 3472,
-      "custo_estimado_brl": 180.06,
-      "titulo": "Véspera de Natal: encontre passagens nacionais a partir de 3.472 milhas LATAM Pass",
-      "link": "https://pontospravoar.com/vespera-natal-encontre-passagens-nacionais-3472-milhas-latam-pass/"
-    }
-  ]
+  "mileage_alerts": []
 }
